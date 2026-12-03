@@ -1,0 +1,8 @@
+{
+  "name": "omp-cot-translate",
+  "version": "0.1.0",
+  "type": "module",
+  "omp": {
+    "extensions": ["./src/index.ts"]
+  }
+}

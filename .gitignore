@@ -1,0 +1,6 @@
+# Local config (README asks users to put OMP_COT_TRANSLATE_API_KEY here)
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
